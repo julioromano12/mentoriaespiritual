@@ -1,0 +1,163 @@
+diff
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cartomancia & Trabalhos Espirituais</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #0e0b14;
+      color: #f5e9d7;
+    }
+    header {
+      background: url('imagem-cartomancia.jpg') center/cover no-repeat;
+      padding: 90px 15px;
+      text-align: center;
+      animation: fadeIn 1.5s ease;
+    }
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.05rem;
+      margin-bottom: 25px;
+    }
+    .btn {
+      background: linear-gradient(135deg, #b8860b, #ffd700);
+      color: #000;
+      padding: 14px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .btn:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 20px rgba(255,215,0,0.7);
+    }
+    section {
+      padding: 50px 15px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 25px;
+    }
+    .card {
+      background: #1a1525;
+      border-radius: 20px;
+      padding: 28px 18px;
+      text-align: center;
+      animation: float 4s ease-in-out infinite;
+    }
+    .card h3 {
+      color: #ffd700;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+    .card p {
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+    footer {
+      background: #09070f;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.8rem;
+      color: #aaa;
+    }
+
+    /* BOTÃO WHATSAPP FIXO */
+    .whatsapp-fixo {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 65px;
+      height: 65px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 20px rgba(37, 211, 102, 0.6);
+      animation: pulse 1.5s infinite;
+      z-index: 999;
+    }
+    .whatsapp-fixo img {
+      width: 36px;
+      height: 36px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+      100% { transform: translateY(0); }
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+      100% { transform: scale(1); }
+    }
+
+    @media (min-width: 768px) {
+      header h1 { font-size: 2.8rem; }
+      .cards { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Consultas de Cartas Ciganas</h1>
+  <p>Atendimento espiritual completo por apenas <strong>R$ 50</strong></p>
+  <a href="#servicos" class="btn">Ver Trabalhos Espirituais</a>
+</header>
+
+<section id="servicos">
+  <h2 style="text-align:center; margin-bottom:40px;">Trabalhos Disponíveis</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Amarração Amorosa</h3>
+      <p>Trabalho espiritual para união, retorno e fortalecimento do amor.</p>
+      <a href="https://wa.me/SEUNUMERO" class="btn">Quero esse</a>
+    </div>
+    <div class="card">
+      <h3>Simpatias Poderosas</h3>
+      <p>Simpatias específicas para amor, dinheiro e caminhos fechados.</p>
+      <a href="https://wa.me/SEUNUMERO" class="btn">Quero esse</a>
+    </div>
+    <div class="card">
+      <h3>Limpeza Espiritual</h3>
+      <p>Remove energias negativas, inveja, olho gordo e bloqueios.</p>
+      <a href="https://wa.me/SEUNUMERO" class="btn">Quero esse</a>
+    </div>
+    <div class="card">
+      <h3>Afastamento de Rival</h3>
+      <p>Trabalho espiritual para afastar interferências externas.</p>
+      <a href="https://wa.me/seunumero
+        " class="btn">Quero esse</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 • Atendimento espiritual sigiloso e personalizado
+</footer>
+
+<a href="https://wa.me/SEUNUMERO" class="whatsapp-fixo" target="_blank">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+
+</body>
+</html>
